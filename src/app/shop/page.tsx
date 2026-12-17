@@ -1,0 +1,7 @@
+import { assetPath } from "@/lib/asset-path";
+import { Breadcrumbs } from "@/components/breadcrumbs";
+import Link from "next/link";
+export default function Shop(){return <main className="container"><Breadcrumbs items={[{ label: "Магазин" }]} />
+<header className="page-intro"><div className="eyebrow">Магазин музея</div><h1>Издания и сувениры</h1><p>Каталог музейных изданий и товаров, связанных с историей и искусством фотографии.</p></header>
+<section className="shop-grid"><article className="shop-card"><div className="shop-photo"><img src={assetPath("/images/figma/karelin-catalog-cover.jpg")} alt="Каталог, посвящённый Андрею Карелину"/></div><h2>Андрей Карелин. Портрет в интерьере</h2><p>Издание о фотографическом наследии Андрея Осиповича Карелина.</p><Link className="text-link" href="/shop/karelin-book">Подробнее ↗</Link></article><article className="shop-card"><div className="shop-photo"><img src={assetPath("/images/figma/catalog-illustration.jpg")} alt="Иллюстрация музейного издания"/></div><h2>Музейные издания</h2><p>Каталоги выставок и книги о фотографии.</p></article><article className="shop-card"><div className="shop-photo"><img src={assetPath("/images/figma/catalog-illustration.jpg")} alt="Фотография музейного каталога"/></div><h2>Каталоги выставок</h2><p>Печатные материалы к выставочным проектам музея.</p></article></section>
+</main>}

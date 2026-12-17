@@ -1,0 +1,7 @@
+import { assetPath } from "@/lib/asset-path";
+import { Breadcrumbs } from "@/components/breadcrumbs";
+export default function PhotoLab(){return <main className="container"><Breadcrumbs items={[{ label: "Фотолаборатория" }]} />
+<header className="page-intro"><div className="eyebrow">Услуги</div><h1>Фотолаборатория</h1><p>Знакомство с аналоговой фотографией и традиционными способами создания изображения.</p></header>
+<section className="service-feature"><div className="service-copy"><h2>Фотография как процесс</h2><p>Фотолаборатория знакомит с практиками аналоговой фотографии, печатью и работой с фотоматериалами.</p><p>Актуальные условия посещения и занятий уточняйте в музее.</p></div><div className="service-photo"><img src={assetPath("/images/figma/cyanotype-workshop-poster.jpg")} alt="Афиша занятий фотолаборатории"/></div></section>
+<section className="section"><h2>Чему можно научиться</h2><div className="info-grid"><article className="info-card"><h3>Печать со стеклянных негативов</h3><p>Знакомство с историческими фотографическими процессами.</p></article><article className="info-card"><h3>Цианотипия</h3><p>Создание отпечатков с характерным синим оттенком.</p></article><article className="info-card"><h3>Семейный фотоальбом</h3><p>Работа с фотографией как способом сохранения памяти.</p></article></div></section>
+</main>}

@@ -1,0 +1,8 @@
+import { assetPath } from "@/lib/asset-path";
+import { Breadcrumbs } from "@/components/breadcrumbs";
+export default function MuseumPage(){return <main className="container"><Breadcrumbs items={[{ label: "О музее" }]} />
+<header className="page-intro"><div className="eyebrow">Русский музей фотографии</div><h1>О музее</h1><p>История музея, коллекция, проекты и информация для посетителей.</p></header>
+<section className="service-feature"><div className="service-copy"><h2>Русский музей фотографии</h2><p>Музей посвящён истории фотографии, её развитию и современным художественным практикам.</p></div><div className="service-photo"><img src={assetPath("/images/figma/museum-interior.jpg")} alt="Интерьер Русского музея фотографии"/></div></section>
+<section className="section"><h2>История и коллекция</h2><div className="museum-gallery"><figure><img src={assetPath("/images/figma/portrait-01.jpg")} alt="Исторический фотографический портрет"/><figcaption>История отечественной фотографии</figcaption></figure><figure><img src={assetPath("/images/figma/portrait-02.jpg")} alt="Исторический фотографический портрет"/><figcaption>Фотографическое наследие музея</figcaption></figure></div><p>Подробные сведения об истории музея и составе коллекции следует дополнить проверенными материалами учреждения.</p></section>
+<section className="section"><h2>Посетителям</h2><div className="info-grid"><article className="info-card"><h3>Выставки</h3><p>Постоянные и временные экспозиции музея.</p></article><article className="info-card"><h3>Мероприятия</h3><p>Лекции, встречи, мастер-классы и специальные проекты.</p></article><article className="info-card"><h3>Контакты</h3><p>Адрес, режим работы и информация для планирования визита.</p></article></div></section>
+</main>}
